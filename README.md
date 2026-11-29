@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/harshits-07/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/harshits-07/LeetCode-Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0724-find-pivot-index](https://github.com/harshits-07/LeetCode-Problems/tree/master/0724-find-pivot-index) |
+| [0867-transpose-matrix](https://github.com/harshits-07/LeetCode-Problems/tree/master/0867-transpose-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -32,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/harshits-07/LeetCode-Problems/tree/master/0053-maximum-subarray) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/harshits-07/LeetCode-Problems/tree/master/0867-transpose-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/harshits-07/LeetCode-Problems/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
